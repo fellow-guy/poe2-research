@@ -22,4 +22,4 @@ If PoB and the game disagree, link the PoB version or calculation code, check wh
 
 ## Comparing classes or ascendancies (e.g. "how will Duelist/Assassin compare?")
 
-Before launch this is a **prediction**: say so. Compare on concrete axes - league-start gear dependence, clear, single target, defenses, Spirit/support needs, unknowns (nodes not shown in the notes, untested numbers) - and cite the node or skill text from the rendered 1.0 pages. After launch, add poe.ninja samples and creator tests with dates.
+Before launch this is a **prediction**: say so. Compare on concrete axes - league-start gear dependence, clear, single target, defenses, Spirit/support needs, unknowns (nodes not shown in the notes, untested numbers) - and cite the node or skill text from the Markdown transcript or its embedded diagrams. After launch, add poe.ninja samples and creator tests with dates.

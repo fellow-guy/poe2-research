@@ -11,7 +11,7 @@ For an upcoming update, tell apart announcement, preliminary notes, pre-download
 - **Last confirmed Early Access patch: 0.5.5h.** Fixed an Atlas Delirium quest blocker, Expedition Runeforging recipe migration and Cinder Spider's leap. [GGG notes](https://www.pathofexile.com/forum/view-thread/4016665)
 - **0.5.5h reset notice.** Runes of Aldur and Forbidden Rites closing and character migration. Check league status before recommending creating characters, trading or farming there. [GGG notice](https://www.pathofexile.com/forum/view-thread/4023015)
 - **1.0 Full Release: 2026-12-11 11:00 PST (14:00 Lima).** Free-to-play, Acts 5 and 6, Duelist and Shadow, swords and daggers, Conquerors of Wraeclast league. The FAQ covers platforms and Early Access character continuity. [GGG FAQ](https://store.steampowered.com/news/app/2694490/view/698783137904199598), [launch page](https://pathofexile2.com/fullrelease)
-- **1.0.0 patch notes** published before launch; digest, page index and instructions for using a local PDF in [patch-1.0.0.md](patch-1.0.0.md). [GGG post](https://pathofexile2.com/community/post/683)
+- **1.0.0 patch notes** published before launch; digest, page index and full Markdown transcript in [patch-1.0.0.md](patch-1.0.0.md). [GGG post](https://pathofexile2.com/community/post/683)
 
 ## Milestones that date a guide
 

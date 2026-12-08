@@ -2,14 +2,9 @@
 
 Stacey_GGG's 1.0.0 notes, captured as a browser print on **2026-12-07 at 20:42 Lima time (UTC-5)**, four days before the planned 2026-12-11 deployment. The announcement runs PDF pages 1-81 (sign-off and author on p. 81); pages 82-90 are forum comments. [Official post](https://pathofexile2.com/community/post/683), [launch FAQ](https://store.steampowered.com/news/app/2694490/view/698783137904199598)
 
-- Optional local PDF: see the [setup instructions](../README.md#optional-pdf-rendering). Use the official post to check images when the original capture is unavailable.
-- Searchable OCR by page: [patch-1.0.0-ocr.txt](patch-1.0.0-ocr.txt). Use `python -I scripts/patch_notes.py find "<regex>"` to get the page of a hit.
+Read the [full searchable Markdown transcript](patch-1.0.0-full.md) for page-by-page details and the original tooltip diagrams. Run `python -I scripts/patch_notes.py find "<regex>"` to locate matches by source page.
 
-## Reliability of the OCR
-
-- Body text (bullet lists) is reliable. **Image tooltips are not**: ascendancy trees (pp. 3-7), skill cards and unique item cards produce garbled lines. Render the page (`scripts/patch_notes.py render N`) and read the image before quoting numbers from them.
-- Pages 1-2 of the print are cropped on the left by the site's navigation overlay, so first words of some lines are missing.
-- Check ranges, signs, negations and qualifiers (increased / more / less / additional / previously) before reproducing a line. Notes describe the change at publication; later hotfixes and notes edits override them.
+Check exact values against the embedded tooltip diagrams when the transcription is unclear. Later official edits and hotfixes take precedence for current gameplay.
 
 ## Page index
 
@@ -35,7 +30,7 @@ Stacey_GGG's 1.0.0 notes, captured as a browser print on **2026-12-07 at 20:42 L
 
 - Acts 5 and 6 complete the campaign: 24 areas, 18 new unique bosses, 20+ new Champion Rare encounters. Interludes are removed and their content moved elsewhere. Early Access characters in an interlude return to Kingsmarch (Act 4); characters with endgame access keep it. Character creation in the Early Access leagues closed with 1.0. (pp. 1-2, 71)
 - **Duelist** (swords): ascendancies **Knight** and **Master at Arms**. The notes show the Knight tree (Honourbound / Valour, Lead the Crusade, Glorious Entrance - Liberator's Chariot, Esteemed Mentor - Summon Squire, Righteous Bastion, Bannerlord with five standards: Maraketh, Karui, Vaal, Ezomyte, Kalguuran). Master at Arms is listed as a new ascendancy with no tree image, so its nodes are **not documented in these notes**. Over 20 one-hand and 20 two-hand sword bases. (pp. 3-5)
-- **Shadow** (daggers, traps, shades; patron Prospero): ascendancies **Assassin** (Soul Collector / Killstreak, Reaper's Touch, Lethal Venom / Necrotic Poison, Prospero's Blade coins, Veil of Night and Elusive Shade with Into the Shadows, First Blood - Bloodstalker, Marked for Death - Assassin's Mark, Dark Fortune - Darkness and Shadowcloak; pp. 5-6) and **Infiltrator** (Stolen Sight, Leave No Trace detonators, Expert Planning, Perfect Crime - Scapegoat, and heist "Target" nodes: Maligaro's Workshop - Neurotoxin and Spectral Impale, Cadigan's Forge - Runeforging / Runic Ward, The Lord's Labyrinth; pp. 6-7). Over 20 dagger and 20 trap bases. Node names were checked on the rendered pages; read the values there too.
+- **Shadow** (daggers, traps, shades; patron Prospero): ascendancies **Assassin** (Soul Collector / Killstreak, Reaper's Touch, Lethal Venom / Necrotic Poison, Prospero's Blade coins, Veil of Night and Elusive Shade with Into the Shadows, First Blood - Bloodstalker, Marked for Death - Assassin's Mark, Dark Fortune - Darkness and Shadowcloak; pp. 5-6) and **Infiltrator** (Stolen Sight, Leave No Trace detonators, Expert Planning, Perfect Crime - Scapegoat, and heist "Target" nodes: Maligaro's Workshop - Neurotoxin and Spectral Impale, Cadigan's Forge - Runeforging / Runic Ward, The Lord's Labyrinth; pp. 6-7). Over 20 dagger and 20 trap bases. Check the diagrams in the full transcript for exact values.
 - New Duelist-themed skills (p. 4-5) include Cyclone, Arcane Parry, Blade Conduit, Charged Slash, Earthrend, Echoing Strikes, Engage, Eviscerate, Perforate, Rain of Steel, Rending Dash, Skewer, Worldcutter. Shadow skills (p. 7-8) include Blade of Night, Blade Vortex, Cobra Lash, Ethereal Knives, Detonate, Eclipse, Nightmare and a set of traps (Cluster, Concussive, Electrocution, Fire, Freezing, Null, Poison).
 - **Conquerors of Wraeclast** league: Varric, recruitment and 70+ campaign points of interest; three endgame factions, sieges, fortresses; commanders take troops and Waystones to clear maps; treasuries can give a material that reforges gear replacing unwanted modifiers with random fractured ones. Challenge rewards: pieces of the **Lordsworn Armour Set** at 2, 4, 6 and 8 challenges. (pp. 1-2)
 

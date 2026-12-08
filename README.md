@@ -17,8 +17,6 @@ python -I scripts/patch_notes.py page 69
 
 See the [patch digest and page index](references/patch-1.0.0.md) for context and citation guidance. GGG authored the [official patch notes](https://pathofexile2.com/community/post/683).
 
-## Optional PDF rendering
-
-Save a PDF of the official post as `sources/poe2-1.0.0-patch-notes.pdf`, install PyMuPDF with `python -m pip install pymupdf`, and run `python -I scripts/patch_notes.py render 5`. The page index follows the original browser capture, so a new print may paginate differently. The repository excludes the PDF.
+The [full Markdown transcript](references/patch-1.0.0-full.md) keeps the original page numbers and includes the illustrated tooltips. Search and page lookup use the repository files with Python's standard library.
 
 Path of Exile 2 belongs to Grinding Gear Games. This is an unofficial research tool.
