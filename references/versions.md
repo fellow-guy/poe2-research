@@ -2,7 +2,7 @@
 
 ## Establishing what is live
 
-Cross-check the [PoE 2 patch notes forum](https://www.pathofexile.com/forum/view-forum/2212), [GGG's PoE 2 news on Steam](https://store.steampowered.com/news/app/2694490) and [pathofexile2.com](https://pathofexile2.com/). If the forum is sorted by activity, read the date of GGG's first post and the status it announces; comments and edits can bump old threads.
+Start with the [PoE 2 community site](https://pathofexile2.com/community) and [GGG's PoE 2 news on Steam](https://store.steampowered.com/news/app/2694490). For older releases, use the [legacy patch notes forum](https://www.pathofexile.com/forum/view-forum/2212). GGG moved PoE 2 patch notes to the dedicated site starting with 1.0.0. Read the date of GGG's original post and verify its deployment status because comments and edits can bump old threads. [GGG migration notice](https://www.pathofexile.com/forum/view-thread/4023062)
 
 For an upcoming update, tell apart announcement, preliminary notes, pre-download, maintenance and completed deployment. Localized forum times can show another day: give the source timezone and convert to the reader's timezone when known. For a specific change, search current and former names, read the base notes, then follow hotfixes and team edits. If a scheduled date has passed, check what actually happened on the servers. For old patches use the [community wiki history](https://www.poe2wiki.net/wiki/Expansion) or [poe2.dev patch index](https://www.poe2.dev/news/patch-notes) and find the original GGG thread; indexes can lag.
 

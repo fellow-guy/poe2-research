@@ -9,6 +9,10 @@ description: All-purpose Path of Exile 2 knowledge and research, including the 1
 
 Answer in **English by default, even when the user writes in Spanish.** Switch only if the user explicitly asks for another language for that answer. Keep in-game English names for skills, items, mods and mechanics so they can be searched in the game, PoE2DB and Trade.
 
+## Refresh local knowledge on first use in a session
+
+Before answering the first PoE 2 question in each conversation, run the check in [Local refresh workflow](references/local-refresh.md). Use web tools to check official patch and hotfix posts and at least one relevant PoE 2 database. Compare the results with the bundled references and `references/local-updates.md`, then save the verified findings to that local file. Use its applicable entries when answering.
+
 ## Route the question
 
 Load only the reference you need:
@@ -33,7 +37,7 @@ Load only the reference you need:
 
 ## Ground rules
 
-1. **Establish the version and mode.** State the patch the answer is for, the date of your information, and the assumed mode (softcore trade unless told otherwise). As of 2026-12-07 the live patch is 0.5.5h and 1.0.0 launches 2026-12-11 11:00 PST; check [versions.md](references/versions.md) and the GGG forum for anything newer. Before launch, 1.0 content is *announced*, not live.
+1. **Establish the version and mode.** State the patch the answer is for, the date of your information, and the assumed mode (softcore trade unless told otherwise). Use the session refresh and [versions.md](references/versions.md) to determine the latest verified live patch. Treat announced content as upcoming until deployment is confirmed.
 2. **Latest official change wins.** For any value a patch may have touched, check the 1.0 notes and later hotfixes before quoting PoE2DB, the wiki, PoB or a guide. Those sources can show pre-1.0 values for days after launch.
 3. **Never import PoE 1.** Shared names (Shadow, Duelist, Assassin, Cyclone, Blade Vortex, Impale, Chaos Orb, Exalted Orb...) behave differently in PoE 2. Confirm every rule from a PoE 2 source.
 4. **Label the evidence.** Separate *confirmed* (GGG notes, game data), *modeled* (PoB 2), *reported* (creators, community tests) and *predicted* (your inference). Never claim to have played, watched a video or run PoB when you only read text.
@@ -46,10 +50,12 @@ Load only the reference you need:
 
 Put the link at the end of the sentence, bullet or row it supports. For the 1.0 notes cite the official post plus the page of the capture, e.g. `[GGG 1.0 notes, PDF p. 69](https://pathofexile2.com/community/post/683)`. For prices and measurements give date, league, unit and conditions. For formulas show inputs, result and assumptions.
 
-## Maintaining this skill
+## Maintaining the bundled reference files
+
+Use this section for intentional edits to the shipped references. Routine session checks write to `references/local-updates.md`.
 
 Edit the installed skill or its source checkout. When a new patch or hotfix lands:
 
 1. Add a dated row to [versions.md](references/versions.md) with the official link.
 2. For a major patch, write `references/patch-<version>.md` (digest + page index) like the 1.0 file; for a hotfix, append to the relevant digest under a "Hotfixes" heading.
-3. Update version-sensitive lines in [glossary.md](references/glossary.md) and the topic references, and the "live patch" sentence in ground rule 1.
+3. Update version-sensitive lines in [glossary.md](references/glossary.md) and the topic references, and the bundled baseline in versions.md.

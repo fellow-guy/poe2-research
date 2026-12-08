@@ -6,6 +6,10 @@ An English-first research skill for Codex and Claude Code. It covers patch histo
 
 Clone this repository as `poe2-research` inside `~/.codex/skills/` for Codex or `~/.claude/skills/` for Claude Code. If you already have a skill by that name, update its files instead. Invoke it with `$poe2-research` in Codex or `/poe2-research` in Claude Code.
 
+## Local updates
+
+On first use in each conversation, the skill checks Grinding Gear Games' patch notes and a relevant PoE 2 database. It records the check and verified changes in the Git-ignored `references/local-updates.md` file and reads those findings in later sessions. This needs web access and write access to the installed skill folder. [Refresh workflow](references/local-refresh.md)
+
 ## Search the notes
 
 From inside the skill directory, run:
