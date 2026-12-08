@@ -1,0 +1,4 @@
+interface:
+  display_name: "Path of Exile 2"
+  short_description: "Research PoE 2 with sources, patch version and 1.0 notes"
+  default_prompt: "Use $poe2-research to answer my Path of Exile 2 question with verified, cited sources."
