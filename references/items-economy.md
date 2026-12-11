@@ -4,6 +4,7 @@
 
 - Distinguish base, unique, variant, implicits, explicits, corruption, fractured and desecrated mods, and legacy versions. 1.0 changed many uniques: check whether a change applies to existing copies, needs a Divine Orb, or only to new drops (1.0 notes pp. 8-23). [PoE2DB catalog](https://poe2db.tw/us/)
 - For a drop, identify whether it is global, boss-specific, league, quest/vendor reward or recipe. Separate "can drop" from drop rate and sample size. If there is no reliable rate, say how it is obtained and what stays unquantified.
+- For caster crafting and weapon bases, read the [December 11 revisions](patch-1.0.0-revisions.md#december-11-nzt-notes-revision). Check renamed items against the [1.0 filter notice](https://pathofexile2.com/community/post/1420) and verify the new and legacy versions separately.
 - For mods with the same text, confirm mod group, prefix/suffix, tier, level, range, domain and tags, and whether it comes from the normal pool or a special source (essence, desecration, rune, league). [Modifiers](https://poe2db.tw/us/Modifiers)
 
 ## Planning a crafting sequence
@@ -19,4 +20,4 @@
 - Give league or realm, date and time, currency and relevant filters. For gear compare base, mods and rolls, corruption, legacy status and supply. Distinguish listed price, suggested price and observed transaction. [Official PoE 2 trade](https://www.pathofexile.com/trade2)
 - For currency and consumables compare unit, batch, volume, conversion and direction. If a page needs a session or returns nothing, say so and give the query or filters to use. [Currency Exchange docs](https://www.pathofexile.com/developer/docs), [poe.ninja](https://poe.ninja/poe2)
 - For farming show investment per map/encounter, observed income, number of runs, time and net profit. When extrapolating, name the drops that carry the return and the variance between sessions. For SSF use the reachable target, attempts and time.
-- **Day-one economy (1.0)**: no prices exist before launch. Do not predict values as facts; reason from scarcity and demand and label it a prediction.
+- **Launch economy**: use observed, timestamped data for the relevant league. Label estimates from scarcity and demand as predictions.

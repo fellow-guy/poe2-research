@@ -19,8 +19,12 @@ python -I scripts/patch_notes.py find "Opening Blow"
 python -I scripts/patch_notes.py page 69
 ```
 
-See the [patch digest and page index](references/patch-1.0.0.md) for context and citation guidance. GGG authored the [official patch notes](https://pathofexile2.com/community/post/683).
+See the [patch digest and page index](references/patch-1.0.0.md) and the [dated launch revisions](references/patch-1.0.0-revisions.md) for context and citation guidance. GGG authored the [official patch notes](https://pathofexile2.com/community/post/683).
 
 The [full Markdown transcript](references/patch-1.0.0-full.md) keeps the original page numbers and includes the illustrated tooltips. Search and page lookup use the repository files with Python's standard library.
+
+## Look up passive nodes
+
+Run `python -I scripts/tree.py node "Manifold Master"` to query GGG's passive tree. The script caches the tagged export on first use. The [bundled ascendancy reference](references/ascendancies-1.0.0.md) includes launch notables and keystones for offline reading.
 
 Path of Exile 2 belongs to Grinding Gear Games. This is an unofficial research tool.

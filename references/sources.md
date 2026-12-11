@@ -7,7 +7,8 @@ Open entity pages and specific sections when answering; front pages are entry po
 | Need | Entry point |
 | --- | --- |
 | News, launch, platforms, editions | [pathofexile2.com](https://pathofexile2.com/), [GGG on Steam](https://store.steampowered.com/news/app/2694490), [official YouTube](https://www.youtube.com/@pathofexile) |
-| Patches, hotfixes, deployments | [PoE 2 patch notes forum](https://www.pathofexile.com/forum/view-forum/2212); the 1.0.0 digest and text index are included (see [patch-1.0.0.md](patch-1.0.0.md)) |
+| Patches, hotfixes, deployments | [PoE 2 community](https://pathofexile2.com/community), [1.0.0 notes](https://pathofexile2.com/community/post/683), [legacy patch forum](https://www.pathofexile.com/forum/view-forum/2212). Use the [local digest and revisions](patch-1.0.0.md) for dated citations. |
+| Versioned passive node text and filter syntax names | [GGG passive tree export](https://github.com/grindinggear/poe2-skilltree-export/tree/1.0.0) (local: `scripts/tree.py`, [ascendancies-1.0.0.md](ascendancies-1.0.0.md)), [GGG 1.0 filter information](https://pathofexile2.com/community/post/1420) |
 | Items for sale | [Official PoE 2 trade](https://www.pathofexile.com/trade2) (often needs a session) |
 | Filters, leagues, characters, exchange, build planner format | [GGG developer docs](https://www.pathofexile.com/developer/docs) |
 | Technical and account issues | [Forum index](https://www.pathofexile.com/forum), [GGG support](https://www.pathofexile.com/support) |
@@ -26,7 +27,7 @@ Make sure a thread, video or endpoint is about PoE 2, not PoE 1. For lore, use i
 | Quests, rewards, monsters | [Quest](https://poe2db.tw/us/Quest), [passive rewards](https://poe2db.tw/us/Passive_skill), [Monster](https://poe2db.tw/us/Monster) |
 | Maps, tablets, Atlas, league mechanics | [EndGame](https://poe2db.tw/us/EndGame), [Waystones](https://poe2db.tw/us/Waystones) |
 
-PoE2DB may switch to 1.0 data before or after launch; check which version a page shows. If the wiki blocks fetching, say so and use PoE2DB or GGG text instead; never cite a partial result as confirming a value you could not read. ExileDB can cross-check data when it covers the version. [ExileDB methodology](https://exiledb.com/about)
+Check which version each PoE2DB entity uses. The [versioned 1.0 patch record](https://poe2db.tw/us/Version_1.0.0) includes dated amendments, but a wiki entry or a surfaced game-data record alone cannot verify live behavior. If the wiki blocks fetching, say so and use PoE2DB or GGG text instead; never cite a partial result as confirming a value you could not read. ExileDB can cross-check data when it covers the version. [ExileDB methodology](https://exiledb.com/about)
 
 ## Tools and community evidence
 

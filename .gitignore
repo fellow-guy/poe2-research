@@ -1,3 +1,4 @@
 sources/*.pdf
+sources/*.json
 scripts/__pycache__/
 /references/local-updates.md
